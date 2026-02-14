@@ -1,0 +1,7 @@
+model_paths:
+  sam: "models/sam_vit_l.pth"
+  diffusion: "diffusers/stable-diffusion-xl-1.0-inpainting-0.1"
+params:
+  device: "cuda"
+  img_size: 1024
+  blur_radius: 5

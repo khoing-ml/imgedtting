@@ -1,0 +1,19 @@
+# Core Deep Learning
+torch
+torchvision
+torchaudio
+
+
+diffusers==0.26.3          
+transformers==4.38.0      
+accelerate==0.27.2         
+segment-anything   
+
+# Image Processing
+opencv-python      
+Pillow             
+numpy              
+
+# Utilities
+pyyaml             
+scipy              
